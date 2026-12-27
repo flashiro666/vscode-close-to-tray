@@ -18,7 +18,7 @@ Make the close button (×) of Visual Studio Code on Windows hide the window to t
 
 ### Install
 
-Download this repository, then run in PowerShell from its folder:
+[**Download the latest release**](https://github.com/flashiro666/vscode-close-to-tray/releases/latest) (the `vscode-close-to-tray-*.zip` file) and extract it. Then run in PowerShell from the extracted folder:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\install.ps1
@@ -69,7 +69,7 @@ powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
 
 ### 安装
 
-下载本仓库，在它的文件夹里用 PowerShell 运行：
+[**下载最新版本**](https://github.com/flashiro666/vscode-close-to-tray/releases/latest)（`vscode-close-to-tray-*.zip`）并解压，然后在解压出来的文件夹里用 PowerShell 运行：
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\install.ps1
